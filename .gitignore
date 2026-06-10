@@ -1,0 +1,19 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+terraform_1.13.0_linux_amd64.zip
+
+# Terraform plans
+*.tfplan
+
+# Variables
+*.tfvars
+*.tfvars.json
+
+# VS Code
+.vscode/
+
+# Environment files
+.env
